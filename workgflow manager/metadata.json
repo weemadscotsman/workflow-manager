@@ -1,0 +1,8 @@
+
+{
+  "name": "CANN.ON.AI",
+  "description": "The ultimate AI autopilot marketing war machine. Automating social media growth, content generation, and engagement funnels.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
